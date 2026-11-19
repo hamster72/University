@@ -14,9 +14,10 @@ int main()
 		}
 		
 		for ( int i=0 ; i<num ; ++i )
-			if( ans[i] < 0 )
-				cout << ans[i] * -1 / 10 % 10 << endl;
-			else
-				cout << ans[i] / 10 % 10 << endl;
+		{
+			if( ans[i] < 0 ) cout << ans[i] * -1 / 10 % 10 << endl;
+			else cout << ans[i] / 10 % 10 << endl;
+		} 
+			
 	}
 } 

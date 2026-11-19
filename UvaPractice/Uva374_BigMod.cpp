@@ -10,11 +10,10 @@ int main()
 		
 		while(power>0)
 		{
-		if(power%2 == 1)
-			ans = ans * base % mod;
+			if(power%2 == 1) ans = ans * base % mod;
 			
-		base = base * base % mod;
-		power /= 2;
+			base = base * base % mod;
+			power /= 2;
 		}
 		
 		cout << ans << endl;
